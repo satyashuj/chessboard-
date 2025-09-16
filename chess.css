@@ -1,0 +1,33 @@
+body{
+   
+    height: 80vh;
+     display: grid;
+    place-items: center;
+}
+.chess-container{
+    height: 400px;
+    width: 400px;
+    border: 2px solid;
+}
+.chess-container .first-row,.chess-container .second-row{
+    display: flex;
+    height: 50px;
+    width: 100%;
+   
+}
+.chess-container .first-row span:nth-child(odd),.chess-container .second-row span:nth-child(even){
+    height: 50px;
+    width: 50px;
+    background: #000;
+    color: white;
+     display: grid;
+    place-items: center;
+}
+.chess-container .first-row span:nth-child(even),.chess-container .second-row span:nth-child(odd){
+    height: 50px;
+    width: 50px;
+    background: white;
+    color: black;
+    display: grid;
+    place-items: center;
+}
